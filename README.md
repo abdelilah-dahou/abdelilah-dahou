@@ -111,7 +111,7 @@ HR data in, accounts out. Built by my AI software factory: agents open pull requ
 
 <div align="center">
 
-![GitHub streak](https://streak-stats.demolab.com?user=Asta-Builds&theme=tokyonight&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com?user=Asta-Builds&theme=tokyonight&hide_border=true&disable_animations=true)
 
 </div>
 
