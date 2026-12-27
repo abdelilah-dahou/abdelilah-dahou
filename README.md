@@ -56,10 +56,10 @@ Security and network toolkit: packet capture, web security header audit, subdoma
 </td>
 <td width="50%" valign="top">
 
-### [identity-hub](https://github.com/abdelilah-dahou/identity-hub) · *in progress*
-HR data in, accounts out. Built by my AI software factory: agents open pull requests, gates check them, a person approves and merges.
+### [linkedin-agent-hub](https://github.com/abdelilah-dahou/linkedin-agent-hub) · *in progress*
+AI agents draft LinkedIn posts and profile rewrites over MCP, and nothing is published until a person approves it.
 
-`Java` `Spring Boot`
+`Next.js` `TypeScript` `PostgreSQL` `MCP`
 
 </td>
 </tr>
