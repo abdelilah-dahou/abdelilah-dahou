@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Asta-Builds/Asta-Builds/main/assets/banner.svg" alt="Abdelilah Dahou, Full-Stack and Backend Engineer, open for freelance" width="100%">
+<img src="assets/banner.svg" alt="Abdelilah Dahou, Full-Stack and Backend Engineer, open to work" width="100%">
 
 </div>
 
@@ -111,6 +111,6 @@ HR data in, accounts out. Built by my AI software factory: agents open pull requ
 
 <div align="center">
 
-**Have a backend, platform or automation project? I'm open for freelance work, remote or in Marrakech.**
+**I'm open to work: freelance projects and new roles, remote or in Marrakech.**
 
 </div>
