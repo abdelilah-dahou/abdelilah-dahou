@@ -107,14 +107,6 @@ HR data in, accounts out. Built by my AI software factory: agents open pull requ
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 
-## 📊 Activity
-
-<div align="center">
-
-![GitHub streak](https://streak-stats.demolab.com?user=Asta-Builds&theme=tokyonight&hide_border=true&disable_animations=true)
-
-</div>
-
 ---
 
 <div align="center">
