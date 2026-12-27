@@ -12,7 +12,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### [OpenShift Operations Portal](https://github.com/Asta-Builds/OpenShift-Operations-Portal)
+### [OpenShift Operations Portal](https://github.com/abdelilah-dahou/OpenShift-Operations-Portal)
 One view of a cluster fleet across several Red Hat ACM hubs: licensing core counts, cost per team and 30/60/90-day capacity forecasts. Designed for air-gapped data centres.
 
 `Java` `Spring Boot` `Angular` `Keycloak` `PostgreSQL`
@@ -20,7 +20,7 @@ One view of a cluster fleet across several Red Hat ACM hubs: licensing core coun
 </td>
 <td width="50%" valign="top">
 
-### [TeamFlow](https://github.com/Asta-Builds/TeamFlow)
+### [TeamFlow](https://github.com/abdelilah-dahou/TeamFlow)
 A virtual software company: specialised AI agents plan, code, review, test and deploy applications, each in an isolated repository.
 
 `Next.js` `NestJS` `Django` `LangGraph` `pgvector`
@@ -30,7 +30,7 @@ A virtual software company: specialised AI agents plan, code, review, test and d
 <tr>
 <td width="50%" valign="top">
 
-### [Internal Developer Platform](https://github.com/Asta-Builds/Internal-Developer-Platform)
+### [Internal Developer Platform](https://github.com/abdelilah-dahou/Internal-Developer-Platform)
 Self-service portal with a service catalogue, project scaffolding, canary releases, live logs, audit trail and a documentation assistant.
 
 `Spring Boot` `Angular` `PostgreSQL` `pgvector` `Docker`
@@ -38,7 +38,7 @@ Self-service portal with a service catalogue, project scaffolding, canary releas
 </td>
 <td width="50%" valign="top">
 
-### [NeoBank](https://github.com/Asta-Builds/NeoBank)
+### [NeoBank](https://github.com/abdelilah-dahou/NeoBank)
 A banking application split into an API gateway, core and notification services, with a web dashboard.
 
 `NestJS` `Angular` `RabbitMQ` `Redis` `PostgreSQL`
@@ -48,7 +48,7 @@ A banking application split into an API gateway, core and notification services,
 <tr>
 <td width="50%" valign="top">
 
-### [Asta-Sec](https://github.com/Asta-Builds/Asta-Sec)
+### [Asta-Sec](https://github.com/abdelilah-dahou/Asta-Sec)
 Security and network toolkit: packet capture, web security header audit, subdomain discovery and port scanning from one menu.
 
 `C++` `Node.js` `libpcap`
@@ -56,7 +56,7 @@ Security and network toolkit: packet capture, web security header audit, subdoma
 </td>
 <td width="50%" valign="top">
 
-### [identity-hub](https://github.com/Asta-Builds/identity-hub) · *in progress*
+### [identity-hub](https://github.com/abdelilah-dahou/identity-hub) · *in progress*
 HR data in, accounts out. Built by my AI software factory: agents open pull requests, gates check them, a person approves and merges.
 
 `Java` `Spring Boot`
