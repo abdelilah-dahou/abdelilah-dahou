@@ -1,72 +1,73 @@
 <div align="center">
 
-# Abdelilah Dahou
-### Full-Stack & Backend Engineer · Marrakech, Morocco
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Full-Stack+%26+Backend+Engineer;Spring+Boot+%7C+NestJS+%7C+TypeScript;Microservices+%26+Cloud-Native+Apps;DevSecOps+%7C+Docker+%7C+Kubernetes)
-
-![Location](https://img.shields.io/badge/Location-Marrakech%2C%20Morocco-blue?style=for-the-badge&logo=google-maps&logoColor=white)
-![Remote](https://img.shields.io/badge/Remote-Worldwide-orange?style=for-the-badge)
-![Open for freelance](https://img.shields.io/badge/Freelance-Open-success?style=for-the-badge)
+<img src="https://raw.githubusercontent.com/Asta-Builds/Asta-Builds/main/assets/banner.svg" alt="Abdelilah Dahou, Full-Stack and Backend Engineer, open for freelance" width="100%">
 
 </div>
 
----
+**I build the backend, the platform around it and the pipeline that ships it.** Spring Boot and NestJS services, cloud-native deployments, and AI agents that do real engineering work under human review.
 
-## About me
+## 🚀 Featured work
 
-I build backends, full-stack web apps and the DevOps around them, with 3+ years of experience. I work remotely and I am open for freelance projects.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **Specialties:** microservices, cloud-native apps, DevSecOps, REST APIs
-- **Languages:** Java, TypeScript, Python, Dart
+### [OpenShift Operations Portal](https://github.com/Asta-Builds/OpenShift-Operations-Portal)
+One view of a cluster fleet across several Red Hat ACM hubs: licensing core counts, cost per team and 30/60/90-day capacity forecasts. Designed for air-gapped data centres.
 
----
+`Java` `Spring Boot` `Angular` `Keycloak` `PostgreSQL`
 
-## Tech stack
+</td>
+<td width="50%" valign="top">
 
-**Backend**
+### [TeamFlow](https://github.com/Asta-Builds/TeamFlow)
+A virtual software company: specialised AI agents plan, code, review, test and deploy applications, each in an isolated repository.
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+`Next.js` `NestJS` `Django` `LangGraph` `pgvector`
 
-**Frontend and mobile**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+### [Internal Developer Platform](https://github.com/Asta-Builds/Internal-Developer-Platform)
+Self-service portal with a service catalogue, project scaffolding, canary releases, live logs, audit trail and a documentation assistant.
 
-**DevOps and cloud**
+`Spring Boot` `Angular` `PostgreSQL` `pgvector` `Docker`
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-**Databases**
+### [NeoBank](https://github.com/Asta-Builds/NeoBank)
+A banking application split into an API gateway, core and notification services, with a web dashboard.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+`NestJS` `Angular` `RabbitMQ` `Redis` `PostgreSQL`
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## Selected projects
+### [Asta-Sec](https://github.com/Asta-Builds/Asta-Sec)
+Security and network toolkit: packet capture, web security header audit, subdomain discovery and port scanning from one menu.
 
-| Project | What it is |
-|---|---|
-| [identity-hub](https://github.com/Asta-Builds/identity-hub) | Open-source identity provisioning hub: HR data in, accounts out (Java) |
-| [linkedin-agent-hub](https://github.com/Asta-Builds/linkedin-agent-hub) | AI agents draft LinkedIn posts and profile rewrites over MCP; nothing publishes without approval (TypeScript) |
-| [EVT](https://github.com/Asta-Builds/EVT) | TypeScript project |
-| [adh-tech](https://github.com/Asta-Builds/adh-tech) | TypeScript project |
+`C++` `Node.js` `libpcap`
 
----
+</td>
+<td width="50%" valign="top">
 
-## Freelance services
+### [identity-hub](https://github.com/Asta-Builds/identity-hub) · *in progress*
+HR data in, accounts out. Built by my AI software factory: agents open pull requests, gates check them, a person approves and merges.
 
-| Service | Description | Delivery |
+`Java` `Spring Boot`
+
+</td>
+</tr>
+</table>
+
+## 🤝 What I can do for you
+
+| Service | What you get | Delivery |
 |---|---|---|
 | **Backend API** | REST and GraphQL APIs with Spring Boot or NestJS | 1–2 weeks |
 | **Microservices** | Distributed systems design and implementation | 2–4 weeks |
@@ -75,12 +76,49 @@ I build backends, full-stack web apps and the DevOps around them, with 3+ years 
 | **Mobile app** | Cross-platform Flutter application | 3–5 weeks |
 | **Code review** | Architecture audit and optimization | 2–5 days |
 
+## 🛠️ Toolbox
+
+**Backend** &nbsp;
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+
+**Frontend &amp; mobile** &nbsp;
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**DevOps &amp; cloud** &nbsp;
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+
+**Data &amp; messaging** &nbsp;
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+
+## 📊 Activity
+
+<div align="center">
+
+![GitHub streak](https://streak-stats.demolab.com?user=Asta-Builds&theme=tokyonight&hide_border=true)
+
+</div>
+
 ---
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Asta-Builds&theme=tokyonight&hide_border=true)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Asta-Builds&style=for-the-badge&color=6E40C9)
+**Have a backend, platform or automation project? I'm open for freelance work, remote or in Marrakech.**
 
 </div>
